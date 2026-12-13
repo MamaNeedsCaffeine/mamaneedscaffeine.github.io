@@ -25,6 +25,12 @@
 @media (prefers-reduced-motion:reduce){.panel:target h2{animation:none;}}
 .tile-crop{display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden;background:#FFF6FA;}
 .tile .tile-crop img{position:absolute;left:-2.871%;top:-4.785%;width:105.742%;max-width:none;height:auto;aspect-ratio:auto;object-fit:fill;}
+.social-drop{text-align:center;margin:0 0 12px;}
+.social-drop summary{list-style:none;display:inline-block;cursor:pointer;padding:11px 24px;border-radius:100px;background:var(--pink-hot);color:#fff;font-family:'Baloo 2',cursive;font-weight:700;font-size:1rem;box-shadow:0 6px 14px rgba(235,62,133,0.35);}
+.social-drop summary::-webkit-details-marker{display:none;}
+.social-drop summary::after{content:" ▾";}
+.social-drop[open] summary::after{content:" ▴";}
+.social-drop .socials{margin-top:12px;}
 </style>
 </head>
 <body>
@@ -39,12 +45,17 @@
     </h1>
     <p class="tagline">Real Tasks. Real People. Real Money.</p>
     <p class="bio">I'm Lauren - a stay-at-home mom of twins who spent five years trying to figure out how to bring in income without giving up the flexibility of being home with my kids. Everything on this page is something I actually use: real apps, real tasks, and real ways to earn from home. My goal is simple - help anyone build a little more independence, one task at a time. ☕</p>
+    <details class="social-drop">
+      <summary>Follow Me on Social Media 💗</summary>
+      <div class="socials">
+        <a href="https://www.tiktok.com/@mamaneedscaffeine1" target="_blank" rel="noopener">TikTok 🤍 Mama Needs Caffeine</a>
+        <a href="https://www.tiktok.com/@choresthatpay?_r=1&_t=ZP-99oazh02ytD" target="_blank" rel="noopener">TikTok 🤍 Chores That Pay</a>
+        <a href="https://www.instagram.com/choresthatpay" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/share/19jVBPWuqv/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.facebook.com/profile.php?id=61594440024129" target="_blank" rel="noopener">Facebook 🤍 Chores That Pay</a>
+      </div>
+    </details>
     <div class="socials">
-      <a href="https://www.tiktok.com/@mamaneedscaffeine1" target="_blank" rel="noopener">TikTok 🤍 Mama Needs Caffeine</a>
-      <a href="https://www.tiktok.com/@choresthatpay?_r=1&_t=ZP-99oazh02ytD" target="_blank" rel="noopener">TikTok 🤍 Chores That Pay</a>
-      <a href="https://www.instagram.com/choresthatpay" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/share/19jVBPWuqv/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.facebook.com/profile.php?id=61594440024129" target="_blank" rel="noopener">Facebook 🤍 Chores That Pay</a>
       <a href="#taxes" class="meta-link">Taxes Info</a>
       <a href="#disclosure" class="meta-link">Affiliate Disclosure</a>
     </div>
